@@ -1,0 +1,10 @@
+.env
+*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.run/
+logs/
+user_uploaded_images/*
+!user_uploaded_images/.gitkeep

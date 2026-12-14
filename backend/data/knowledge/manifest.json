@@ -1,0 +1,46 @@
+[
+  {
+    "id": "citizen_tcm_health",
+    "file": "raw/citizen_tcm_health.md",
+    "title": "中国公民中医养生保健素养（项目整理摘要）",
+    "source": "国家中医药管理局、原国家卫生计生委",
+    "source_url": "https://www.natcm.gov.cn/bangongshi/gongzuodongtai/2018-03-25/5248.html",
+    "scope": "中医健康教育与一般养生保健",
+    "applicable_population": ["一般成年人"],
+    "tags": ["饮食", "起居", "情志", "运动", "体质"],
+    "usage_note": "根据公开文件自主整理的项目摘要，不替代原文或医疗建议"
+  },
+  {
+    "id": "tcm_service_safety",
+    "file": "raw/tcm_service_safety.md",
+    "title": "中医养生保健服务边界（项目整理摘要）",
+    "source": "国家中医药管理局《中医养生保健服务规范（试行）》",
+    "source_url": "https://www.natcm.gov.cn/zxyjhyssmzyys/gongzuodongtai/2023-05-06/30455.html",
+    "scope": "健康咨询安全边界",
+    "applicable_population": ["所有用户"],
+    "tags": ["安全", "处方", "就医", "风险"],
+    "usage_note": "根据主动公开规范自主整理的安全摘要"
+  },
+  {
+    "id": "public_health_tcm",
+    "file": "raw/public_health_tcm.md",
+    "title": "国家基本公共卫生服务中的中医药健康管理（项目整理摘要）",
+    "source": "国家卫生计生委《国家基本公共卫生服务规范（第三版）》",
+    "source_url": "https://www.nhc.gov.cn/jws/s3578/201703/d20c37e23e1f4c7db7b8e25f34473e1b.shtml",
+    "scope": "重点人群中医药健康管理",
+    "applicable_population": ["65岁及以上老年人", "0至36个月儿童的监护人"],
+    "tags": ["体质辨识", "老年人", "儿童", "健康管理"],
+    "usage_note": "仅整理健康管理流程和适用范围，不能跨人群直接套用"
+  },
+  {
+    "id": "tongue_observation",
+    "file": "raw/tongue_observation.md",
+    "title": "舌象观察与采集规范（项目整理摘要）",
+    "source": "市场监管总局中医四诊标准解读及舌象术语国家标准介绍",
+    "source_url": "https://www.samr.gov.cn/bzjss/bzjd/art/2022/art_d96f4e909dd04ed082b20b5fdf87e84a.html",
+    "scope": "舌象图片采集与客观描述",
+    "applicable_population": ["上传舌象图片的用户"],
+    "tags": ["舌象", "望诊", "图片质量", "术语"],
+    "usage_note": "依据官方标准解读自主整理；不包含或替代标准全文"
+  }
+]
