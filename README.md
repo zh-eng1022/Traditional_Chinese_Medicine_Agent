@@ -698,6 +698,5 @@ curl --max-time 240 -X POST http://127.0.0.1:8000/chat/send \
 
 ## 作者
 
-- 开发者：李新蕊 Summer
 - GitHub：<https://github.com/releerr/Traditional_Chinese_Medicine_Agent>
 - 邮箱：<releehi@163.com>
